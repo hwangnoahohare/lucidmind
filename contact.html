@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Contact — Lucid Mind</title>
+  <meta name="description" content="Book a session or request a free 15‑minute call." />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect x='4' y='4' width='92' height='92' rx='20' fill='%23111827'/><path d='M50 22c16 0 28 12 28 28S66 78 50 78 22 66 22 50 34 22 50 22Z' fill='%2322c55e'/><path d='M50 30v40' stroke='white' stroke-width='4'/></svg>"/>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="alternate" hreflang="en" href="contact.html"/>
+  <link rel="alternate" hreflang="ko" href="contact-ko.html"/>
+  <meta http-equiv="content-language" content="en"/>
+
+</head>
+<body data-page="contact">
+
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header>
+    <div class="container nav" role="navigation" aria-label="Main">
+      <a class="brand" href="index.html" aria-label="Lucid Mind home">
+        <svg viewBox="0 0 48 48" aria-hidden="true" focusable="false">
+          <defs><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#22c55e"/><stop offset="1" stop-color="#16a34a"/></linearGradient></defs>
+          <circle cx="24" cy="24" r="23" fill="url(#g)" opacity=".25"/>
+          <path d="M24 8c9.5 0 16.5 7 16.5 16.5S33.5 41 24 41 7.5 34 7.5 24.5 14.5 8 24 8Z" fill="url(#g)"/>
+          <path d="M24 14v20" stroke="#111827" stroke-width="2.5" stroke-linecap="round"/>
+        </svg>
+        <span>Lucid Mind</span>
+      </a>
+      <nav class="nav-links" aria-label="Section links">
+        <a href="about.html">About</a>
+        <a href="services.html">Services</a>
+        <a href="approach.html">Approach</a>
+        <a href="testimonials.html">Testimonials</a>
+        <a href="faqs.html">FAQs</a>
+        <a href="contact.html">Contact</a>
+        <a class="cta" href="contact.html">Book a session</a>
+        <button id="langToggle" class="lang-toggle" aria-label="Toggle language">한국어</button>
+      </nav>
+      <button class="burger" id="burger" aria-controls="mobileMenu" aria-expanded="false" aria-label="Open menu">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+      </button>
+    </div>
+    <div id="mobileMenu" class="container" hidden>
+      <a href="about.html">About</a>
+      <a href="services.html">Services</a>
+      <a href="approach.html">Approach</a>
+      <a href="testimonials.html">Testimonials</a>
+      <a href="faqs.html">FAQs</a>
+      <a href="contact.html">Contact</a>
+      <a class="cta" href="contact.html">Book a session</a>
+      <button id="langToggle" class="lang-toggle" aria-label="Toggle language">한국어</button>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-intro">
+      <div class="container">
+        <h1 class="section-title">Book a session</h1>
+        <p class="section-lead">Share what you’re looking for and times that suit. I’ll reply within 1–2 working days.</p>
+      </div>
+    </section>
+    <section>
+      <div class="container">
+        <form aria-label="Contact form" method="post" action="#">
+          <div><label for="name">Your name</label><input id="name" name="name" autocomplete="name" required /></div>
+          <div><label for="email">Email</label><input id="email" type="email" name="email" autocomplete="email" required /></div>
+          <div><label for="service">Service (optional)</label>
+            <select id="service" name="service">
+              <option value="">Select…</option>
+              <option>Stress & Anxiety</option>
+              <option>Low Mood & Depression</option>
+              <option>ADHD / Neurodiversity</option>
+              <option>Mindfulness‑Based Therapy</option>
+              <option>Relationships & Boundaries</option>
+              <option>Life Transitions</option>
+            </select>
+          </div>
+          <div><label for="message">Message</label><textarea id="message" name="message" placeholder="A few lines about what you’d like support with…"></textarea></div>
+          <div style="display:flex; gap:10px; align-items:center; flex-wrap: wrap;">
+            <button class="btn btn-primary" type="submit">Send message</button>
+            <a class="btn btn-outline" href="mailto:hello@lucidmind.example" aria-label="Email Lucid Mind">Or email directly</a>
+          </div>
+          <p class="aside">By submitting, you agree to be contacted about your enquiry. Your details are kept confidential.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container" style="display:flex;gap:12px;align-items:center;justify-content:space-between;flex-wrap:wrap;">
+      <small>© <span id="year"></span> Lucid Mind. All rights reserved.</small>
+      <small><a href="#">Privacy</a> · <a href="#">Terms</a></small>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+
+</body>
+</html]
